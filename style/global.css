@@ -1,0 +1,52 @@
+@font-face {
+    font-family: "Super-Hero";
+    src: url(../fonts/international_super_hero_out.woff2);
+    font-style: normal;
+    font-display: swap;
+    font-weight: 400;
+}
+
+*,
+*::before,
+*::after {
+
+    box-sizing: border-box;
+
+}
+
+html,
+body {
+
+    height: 100%;
+
+}
+
+body {
+
+    font-family: "Super-Hero";
+    margin: 0;
+
+}
+
+img {
+
+    max-width: 100%;
+    height: auto;
+    object-fit: cover;
+
+}
+
+a {
+
+    color: inherit;
+
+}
+
+h1,
+h2,
+h3,
+p {
+
+    margin: 0;
+
+}
