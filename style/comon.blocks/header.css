@@ -1,0 +1,37 @@
+.header {
+}
+.header__container {
+}
+ .header__box {
+    margin-block: 50px 30px;
+    display: flex;
+    justify-content: space-between;
+}
+.header__box-name {
+}
+.header__box-name-img {
+}
+.header__nav {
+  
+}
+.herader__nav-list {
+    display: flex;
+    gap: 50px;
+}
+.header__nav-list-item {
+    
+}
+.header__nav-list-item-link {
+    text-decoration: none;
+    
+}
+.header__box-svg {
+}
+.header__box-svg-first {
+    width:30px;
+    height: 30px;
+}
+.header__box-svg-seccond {
+    width: 30px;
+    height: 30px;
+}

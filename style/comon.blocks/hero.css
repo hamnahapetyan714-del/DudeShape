@@ -1,0 +1,45 @@
+.main {
+}
+.hero {
+}
+.hero__container {
+    display: flex;
+    max-width: 1200px;
+    height: 616px;
+    margin-bottom: 140px;
+}
+
+.hero__box-img {
+   
+
+}
+.hero__img {
+    min-height: 616px;
+    max-width: 411px;
+}
+.hero__box-content {
+    background-color: #154444;
+    padding: 100px 20px 140px 100px;
+}
+
+.hero__box-content-title {
+font-weight: 700;
+font-size: 60px;
+color: #fff;
+margin-bottom: 20px;
+}
+.hero__box-content-text {
+font-weight: 400;
+font-size: 20px;
+line-height: 125%;
+color: #fff;
+margin-bottom: 35px;
+}
+.hero__box-content-button {
+    width: 172px;
+height: 56px;
+font-weight: 400;
+font-size: 20px;
+line-height: 125%;
+color: #154444;
+}

@@ -1,0 +1,51 @@
+.buy {
+    margin-bottom: 385px;
+}
+.buy__container {
+
+}
+
+.buy__title {
+font-weight: 700;
+font-size: 32px;
+line-height: 162%;
+color: #242424;
+margin-bottom: 20px;
+}
+.buy__text {
+font-weight: 400;
+font-size: 20px;
+line-height: 135%;
+color: #383738;
+margin-bottom:80px;
+}
+.buy__list {
+    display: flex;
+    gap: 30px;
+}
+
+.buy__list-item {
+}
+.buy__list-item-img {
+}
+.buy__list-item-box {
+}
+.buy__list-item-title {
+font-weight: 500;
+font-size: 20px;
+line-height: 135%;
+color: #242424;
+margin-bottom: 20px;
+}
+.buy__list-item-price {
+font-weight: 500;
+font-size: 24px;
+line-height: 129%;
+color: #154444;
+}
+.buy__list-item-button {
+    width: 78px;
+height: 32px;
+background: #244d4d;
+color: white;
+}

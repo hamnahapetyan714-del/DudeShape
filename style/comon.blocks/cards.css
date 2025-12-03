@@ -1,0 +1,18 @@
+.cards__container {
+    margin-bottom: 140px;
+}
+
+.cards__title {
+    text-align: center;
+font-weight: 700;
+font-size: 32px;
+color: #244d4d;
+margin-bottom: 40px;
+}
+
+.cards__box {
+    display: flex;
+    justify-content: space-around;
+}
+.cards__box-img {      
+}
